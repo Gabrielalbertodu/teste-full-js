@@ -1,0 +1,5 @@
+npm install express 
+npm install -g nodemon
+npm install mysql2
+
+#npx nodemon server.js
